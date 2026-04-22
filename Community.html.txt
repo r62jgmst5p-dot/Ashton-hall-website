@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashton Hall — Discipline Builds Champions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────── -->
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">ASHTON <span>HALL</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <button class="cart-icon-btn btn btn-ghost" style="padding:10px 16px;">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count">0</span>
+          </button>
+          <a href="programs.html" class="btn btn-primary">Join The Program</a>
+        </div>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+
+  <nav class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="shop.html">Shop</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+    <a href="programs.html" class="btn btn-primary" style="margin-top:16px;">Join The Program</a>
+  </nav>
+
+  <!-- ─── HERO ────────────────────────────────────────── -->
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow"><span>Official Training Program</span></div>
+        <h1 class="hero-title">DISCIPLINE<br>BUILDS<br><em>CHAMPIONS.</em></h1>
+        <p class="hero-subtitle">Train your body, sharpen your mind, become unstoppable. Elite fitness programs built for those who refuse to settle.</p>
+        <div class="hero-buttons">
+          <a href="programs.html" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Start Your 30-Day Challenge</a>
+          <a href="programs.html" class="btn btn-outline">View Programs</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">500K<span style="font-size:1.2rem">+</span></div>
+            <div class="stat-label">Followers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">100K<span style="font-size:1.2rem">+</span></div>
+            <div class="stat-label">Transformations Inspired</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">365</div>
+            <div class="stat-label">Daily Discipline Motivation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down" style="color:var(--gold);font-size:.8rem;"></i>
+    </div>
+  </section>
+
+  <!-- ─── FEATURES ─────────────────────────────────────── -->
+
+  <section class="features">
+    <div class="container">
+      <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto;">
+        <span class="section-tag">Why Ashton Hall</span>
+        <h2 class="section-title">BUILT FOR THE <em class="gold">ELITE</em></h2>
+        <p class="section-subtitle" style="margin:0 auto 0;">Everything you need to transform your body, discipline your mind, and dominate your goals.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h3>Discipline Routine System</h3>
+          <p>A structured, daily discipline framework that builds unbreakable habits and consistently pushes you beyond your limits — no excuses.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h3>Workout Plans & Meal Guides</h3>
+          <p>Science-backed training splits combined with macro-specific nutrition plans. Every meal, every set, every rep — calculated to get results.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Exclusive Community Challenges</h3>
+          <p>Weekly challenges, accountability partners, and a brotherhood of serious athletes. Compete, connect, and level up together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TRANSFORMATION GALLERY ─────────────────────── -->
+
+  <section class="gallery">
+    <div class="container">
+      <div class="gallery-header reveal-left">
+        <div>
+          <span class="section-tag">Real Results</span>
+          <h2 class="section-title">TRANSFORMATION<br><em class="gold">GALLERY</em></h2>
+        </div>
+        <a href="community.html" class="btn btn-ghost">See All Stories</a>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Transformation 1" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Marcus R.</h4>
+            <p>Lost 28 lbs in 8 weeks</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Transformation 2" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Devon W.</h4>
+            <p>Gained 12 lbs muscle</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Transformation 3" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Tyrone M.</h4>
+            <p>Elite physique in 12 weeks</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Transformation 4" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>James K.</h4>
+            <p>30-Day Lock In graduate</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=600&q=80" alt="Transformation 5" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Nathan B.</h4>
+            <p>Shredded in 6 weeks</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img class="gallery-img" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="Transformation 6" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Chris L.</h4>
+            <p>Total body recomp</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BEST SELLER PROGRAM ───────────────────────── -->
+
+  <section class="best-seller">
+    <div class="container">
+      <div class="best-seller-inner">
+        <div class="program-img-wrap reveal-left">
+          <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&q=80" alt="30-Day Challenge" loading="lazy">
+          <div class="program-badge">BEST SELLER</div>
+        </div>
+        <div class="reveal-right">
+          <span class="section-tag">Featured Program</span>
+          <h2 class="section-title">30-DAY <em class="gold">LOCK IN</em><br>CHALLENGE</h2>
+          <p style="color:var(--off-white);line-height:1.8;margin-bottom:16px;">The flagship program that started it all. 30 days of elite-level training, nutrition, and mental fortitude designed to completely transform your body and mindset.</p>
+          <div class="program-price">$47 <span>$97</span></div>
+          <ul class="program-features">
+            <li><i class="fa-solid fa-check"></i> 30 fully-structured daily workout sessions</li>
+            <li><i class="fa-solid fa-check"></i> Comprehensive macro meal plan (3 tiers)</li>
+            <li><i class="fa-solid fa-check"></i> Morning discipline routine framework</li>
+            <li><i class="fa-solid fa-check"></i> Progress tracking app & journal templates</li>
+            <li><i class="fa-solid fa-check"></i> Private community access & daily challenges</li>
+            <li><i class="fa-solid fa-check"></i> Video library — 60+ instructional videos</li>
+            <li><i class="fa-solid fa-check"></i> 30-day money-back guarantee</li>
+          </ul>
+          <div class="program-cta">
+            <a href="programs.html" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Enroll Now — $47</a>
+          </div>
+          <div class="guarantee" style="margin-top:16px;">
+            <i class="fa-solid fa-shield-halved"></i> 30-Day Money-Back Guarantee · No Questions Asked
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ──────────────────────────────── -->
+
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <span class="section-tag" style="display:block;margin:0 auto 16px;">Testimonials</span>
+        <h2 class="section-title">WHAT THEY <em class="gold">SAY</em></h2>
+        <p class="section-subtitle">Real results from real people who chose to lock in.</p>
+      </div>
+      <div class="slider-wrap">
+        <div style="overflow:hidden;">
+          <div class="slider-track">
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-text">"I've tried dozens of programs. Nothing comes close to this. The structure, the community, the results — Ashton Hall is the real deal. Down 24 lbs and I've never felt more powerful."</p>
+              <div class="t-author">
+                <img class="t-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Marcus">
+                <div>
+                  <div class="t-name">Marcus R.</div>
+                  <div class="t-role">30-Day Challenge Graduate</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-text">"The discipline system changed everything. It's not just about the gym — it rewired how I think, how I eat, how I attack every single day. Best investment I've ever made."</p>
+              <div class="t-author">
+                <img class="t-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Devon">
+                <div>
+                  <div class="t-name">Devon W.</div>
+                  <div class="t-role">Muscle Growth Blueprint</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-text">"I was skeptical at first. 6 weeks into the Shred & Cut program, I had visible abs for the first time in my life. The meal plan alone is worth 10x the price."</p>
+              <div class="t-author">
+                <img class="t-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="James">
+                <div>
+                  <div class="t-name">James K.</div>
+                  <div class="t-role">Shred & Cut System</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-text">"The community alone makes it worth every cent. Daily check-ins, challenges, genuine accountability. Ashton built something special. I'm on my third program now."</p>
+              <div class="t-author">
+                <img class="t-avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt="Tyrone">
+                <div>
+                  <div class="t-name">Tyrone M.</div>
+                  <div class="t-role">Elite Community Member</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="t-stars">★★★★★</div>
+              <p class="t-text">"Went from 18% to 11% body fat in 8 weeks on the Muscle Growth Blueprint. The progressive overload system is insane. No fluff, just results. Ashton is the GOAT."</p>
+              <div class="t-author">
+                <img class="t-avatar" src="https://images.unsplash.com/photo-1463453091185-61582044d556?w=100&q=80" alt="Nathan">
+                <div>
+                  <div class="t-name">Nathan B.</div>
+                  <div class="t-role">Muscle Growth Blueprint</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="sliderPrev"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="slider-dots">
+            <button class="slider-dot active"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+          </div>
+          <button class="slider-btn" id="sliderNext"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NEWSLETTER ────────────────────────────────── -->
+
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <span class="section-tag">Free Value</span>
+        <h2 class="section-title" style="text-align:center;">JOIN THE <em class="gold">MOVEMENT</em></h2>
+        <p style="color:var(--off-white);text-align:center;">Get weekly workout tips, discipline tactics, and exclusive early access to new programs. No spam — only value.</p>
+        <form class="nl-form" id="nlForm">
+          <input type="email" class="nl-input" placeholder="Enter your email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="nl-note">Join 50,000+ athletes who already receive weekly content.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ───────────────────────────────────── -->
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:1.4rem;">ASHTON <span>HALL</span></div>
+          <p>Elite fitness programs, digital products, and a community built on discipline, hard work, and real results. No shortcuts. Just champions.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="programs.html">30-Day Lock In</a></li>
+            <li><a href="programs.html">Muscle Growth Blueprint</a></li>
+            <li><a href="programs.html">Shred & Cut System</a></li>
+            <li><a href="programs.html">Beginner Reset</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">About Ashton</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Ashton Hall. All rights reserved.</p>
+        <p>Built for Champions. Designed for Winners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
